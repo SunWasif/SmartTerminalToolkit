@@ -1,0 +1,10 @@
+
+# Compiled executable
+toolkit.exe
+
+# Object files
+*.o
+*.obj
+
+# IDE and editor files
+.vscode/
