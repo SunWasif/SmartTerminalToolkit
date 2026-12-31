@@ -140,3 +140,22 @@ Smart Terminal Toolkit demonstrates how multiple practical utilities can be deve
 
 The project emphasizes code reusability, modular design, input validation and practical implementation of core programming concepts.
 
+## Screenshots
+
+### Main Menu
+![Main Menu](screenshots/main-menu.png)
+
+### Password Generator
+![Password Generator](screenshots/password-generator.png)
+
+### File Analyzer
+![File Analyzer](screenshots/file-analyzer.png)
+
+### Text Analyzer
+![Text Analyzer](screenshots/text-analyzer.png)
+
+### Calculator
+![Calculator](screenshots/calculator.png)
+
+### Number Converter
+![Number Converter](screenshots/number-convertor.png)
