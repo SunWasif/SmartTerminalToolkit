@@ -5,14 +5,6 @@
 
 using namespace std;
 
-
-#include <iostream>
-#include <cmath>
-#include <limits>
-#include "toolkit.h"
-
-using namespace std;
-
 void calculator()
 {
     int choice;

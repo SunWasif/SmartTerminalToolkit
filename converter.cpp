@@ -104,7 +104,12 @@ void numberConverter()
         }
 
         cout << "Enter the number: ";
-        cin >> input;
+
+        if (!(cin >> input))
+        {
+            cout << "Input error! Returning to main menu." << endl;
+            return;
+        }
 
         switch (choice)
         {
@@ -120,7 +125,8 @@ void numberConverter()
                 break;
             }
 
-            int base = (choice == 1) ? 2 : (choice == 3) ? 8 : 16;
+            int base = (choice == 1) ? 2 : (choice == 3) ? 8
+                                                         : 16;
 
             result = decimalToBase(number, base);
 
@@ -140,7 +146,8 @@ void numberConverter()
         {
             // Binary, Octal or Hexadecimal to Decimal
 
-            int base = (choice == 2) ? 2 : (choice == 4) ? 8 : 16;
+            int base = (choice == 2) ? 2 : (choice == 4) ? 8
+                                                         : 16;
 
             if (!baseToDecimal(input, base, decimalResult))
             {

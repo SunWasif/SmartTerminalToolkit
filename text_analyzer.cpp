@@ -5,7 +5,9 @@
 #include <map>
 #include <sstream>
 #include <iomanip>
+#include <algorithm>
 #include "toolkit.h"
+
 
 using namespace std;
 
